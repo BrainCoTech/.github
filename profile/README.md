@@ -135,9 +135,15 @@
     </tr>
     <!-- ===== Ecosystem ===== -->
     <tr>
-      <td colspan="1" rowspan="4" align="center">
+      <td colspan="1" rowspan="5" align="center">
         <b>Ecosystem</b>
       </td>
+      <td>
+        <a href="https://braincotech.github.io/Revo3-Demos/#collection">Revo3 Demo Showcase</a><br>
+        Videos of Revo 3 on real hardware and in simulation, including teleoperation, robot learning, and tactile sensing.
+      </td>
+    </tr>
+    <tr>
       <td>
         <a href="https://github.com/BrainCoTech/unitree-g1-brainco-hand">Revo Hand + Unitree G1</a><br>
         Revo 2 integration with Unitree G1 humanoid (23 DoF Edu and 29 DoF Advanced). Dual-arm and dual-hand ROS 2 control with IK solver.
