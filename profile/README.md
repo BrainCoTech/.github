@@ -162,7 +162,9 @@
         📖 <b>Robot Arm:</b><br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo2.html">Revo Hand + 6 DoF Arm (Revo 2)</a><br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo1.html">Revo Hand + 6 DoF Arm (Revo 1)</a><br>
-        Video demos and example code for hand-arm integration.
+        Video demos and example code for hand-arm integration.<br>
+        <a href="https://github.com/BrainCoTech/revo2_demos">Revo 2 Robotic Arm Demos</a><br>
+        Example code for barcode scanning, vision-guided pouring, and tactile fruit grasping.
       </td>
     </tr>
     <tr>
