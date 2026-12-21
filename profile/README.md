@@ -73,8 +73,7 @@
       </td>
       <td>
         <a href="https://github.com/BrainCoTech/brainco-description">BrainCo Description</a><br>
-        URDF assets and conversion tools for Revo 2, Revo 3, and robotic arms. Generate MJCF and USD locally using the <a href="https://github.com/BrainCoTech/brainco-description/blob/main/CONVERSION.md">conversion guide</a>.<br>
-        <a href="https://github.com/BrainCoTech/brainco-description/blob/main/RELEASE_NOTES.md#20261025">20261025 release notes</a>
+        URDF assets and conversion tools for Revo 2, Revo 3, and robotic arms.
       </td>
     </tr>
     <tr>
