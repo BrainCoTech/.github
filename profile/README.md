@@ -134,7 +134,7 @@
     </tr>
     <!-- ===== Ecosystem ===== -->
     <tr>
-      <td colspan="1" rowspan="5" align="center">
+      <td colspan="1" rowspan="4" align="center">
         <b>Ecosystem</b>
       </td>
       <td>
@@ -145,12 +145,8 @@
     <tr>
       <td>
         <a href="https://github.com/BrainCoTech/unitree-g1-brainco-hand">Revo Hand + Unitree G1</a><br>
-        Revo 2 integration with Unitree G1 humanoid (23 DoF Edu and 29 DoF Advanced). Dual-arm and dual-hand ROS 2 control with IK solver.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        📖 <b>Unitree G1 Guides:</b>
+        Revo 2 integration with Unitree G1 humanoid (23 DoF Edu and 29 DoF Advanced). Dual-arm and dual-hand ROS 2 control with IK solver.<br>
+        Guides:
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree.html">Demo</a>
         · <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree_tutorial.html">Tutorial</a>
         · <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree_faq.html">FAQ</a>
@@ -161,9 +157,7 @@
         📖 <b>Robot Arm:</b><br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo2.html">Revo Hand + 6 DoF Arm (Revo 2)</a><br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo1.html">Revo Hand + 6 DoF Arm (Revo 1)</a><br>
-        Video demos and example code for hand-arm integration.<br>
-        <a href="https://github.com/BrainCoTech/revo2_demos">Revo 2 Robotic Arm Demos</a><br>
-        Example code for barcode scanning, vision-guided pouring, and tactile fruit grasping.
+        <a href="https://github.com/BrainCoTech/revo2_demos">Revo 2 Robotic Arm Demos</a>
       </td>
     </tr>
     <tr>
@@ -171,11 +165,10 @@
         📖 <b>Teleoperation:</b><br>
         <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo3_retargeting">Revo3 + MANUS Glove</a><br>
         <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo2_retargeting">Revo2 + MANUS / Hex Glove</a><br>
-        ROS 2 Humble teleoperation workspaces; select the branch for your hardware.<br>
+        ROS 2 Humble workspaces. Choose the branch that matches your hand and glove.<br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/arm.html">Revo Hand + EMG Armband</a><br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_brainco.html">Revo Hand + BrainCo Glove</a><br>
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_manus.html">Revo Hand + Manus Glove</a><br>
-        Teleoperation via EMG armband, motion capture glove, or Manus data glove.
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_manus.html">Revo Hand + Manus Glove</a>
       </td>
     </tr>
   </tbody>
@@ -183,7 +176,7 @@
 
 ---
 
-## 🧠 Neural Interface — Open Source Projects
+## 🧠 Neural Interface — SDKs and Examples
 
 > 🔒 Repositories marked with a lock are private. Please [contact us](mailto:pr@brainco.cn) for access.
 
