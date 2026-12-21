@@ -112,7 +112,7 @@
     <tr>
       <td>
         <a href="https://github.com/BrainCoTech/RevoLab">RevoLab (Reinforcement Learning)</a><br>
-        Reinforcement learning environments based on NVIDIA Isaac Lab, and sim-to-real scripts.
+        Isaac Lab reinforcement learning environments and training examples for Revo 3 and Revotron arm-hand systems.
       </td>
     </tr>
     <!-- ===== Ecosystem ===== -->
@@ -127,10 +127,10 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/BrainCoTech/unitree-g1-brainco-hand">Revo Hand + Unitree G1</a><br>
+        <a href="https://github.com/BrainCoTech/unitree-g1-brainco-hand">Revo 2 + Unitree G1 (Code)</a><br>
         Revo 2 integration with Unitree G1 humanoid (23 DoF Edu and 29 DoF Advanced). Dual-arm and dual-hand ROS 2 control with IK solver.<br>
         Guides:
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree.html">Demo</a>
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree.html">Overview</a>
         · <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree_tutorial.html">Tutorial</a>
         · <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/unitree_faq.html">FAQ</a>
       </td>
@@ -147,12 +147,12 @@
     <tr>
       <td>
         📖 <b>Teleoperation:</b><br>
-        <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo3_retargeting">Revo3 + MANUS Glove</a><br>
-        <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo2_retargeting">Revo2 + MANUS / Hex Glove</a><br>
+        <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo3_retargeting">Revo 3 + MANUS Glove (Code)</a><br>
+        <a href="https://github.com/BrainCoTech/Revo-Retargeting/tree/revo2_retargeting">Revo 2 + MANUS / Hex Glove (Code)</a><br>
         ROS 2 Humble workspaces. Choose the branch that matches your hand and glove.<br>
         <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/arm.html">Revo Hand + EMG Armband</a><br>
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_brainco.html">Revo Hand + BrainCo Glove</a><br>
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_manus.html">Revo Hand + Manus Glove</a>
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_brainco.html">Revo 1 + Robot Arm with BrainCo Glove (Guide)</a><br>
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/glove_manus.html">Revo 2 + MANUS Glove (Guide)</a>
       </td>
     </tr>
   </tbody>
