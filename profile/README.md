@@ -57,6 +57,22 @@
         Python &amp; C/C++ examples for Revo 2 and Revo 1. Python examples for Control Glove and EMG Armband.
       </td>
     </tr>
+    <!-- ===== ROS ===== -->
+    <tr>
+      <td colspan="1" rowspan="2" align="center">
+        <b>ROS</b>
+      </td>
+      <td>
+        <a href="https://github.com/BrainCoTech/brainco_revo3_ros2">Revo3 Hand ROS 2 Driver</a><br>
+        ROS 2 Humble packages for Revo3 21-DoF hands, including hardware driver, URDF/xacro description, and MIT command controller.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/BrainCoTech/brainco_hand_ros2">Revo 2 Hand ROS 2 Driver</a><br>
+        ROS 2 driver for Revo 2 hand control.
+      </td>
+    </tr>
     <!-- ===== Firmware ===== -->
     <tr>
       <td align="center">
@@ -82,22 +98,6 @@
         <b>Legacy Revo 2 URDF packages</b> ·
         <a href="https://github.com/BrainCoTech/revo2_description">ROS 2</a> ·
         <a href="https://github.com/BrainCoTech/revo2_description_ros1">ROS 1</a>
-      </td>
-    </tr>
-    <!-- ===== ROS ===== -->
-    <tr>
-      <td colspan="1" rowspan="2" align="center">
-        <b>ROS</b>
-      </td>
-      <td>
-        <a href="https://github.com/BrainCoTech/brainco_revo3_ros2">Revo3 Hand ROS 2 Driver</a><br>
-        ROS 2 Humble packages for Revo3 21-DoF hands, including hardware driver, URDF/xacro description, and MIT command controller.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/BrainCoTech/brainco_hand_ros2">Revo 2 Hand ROS 2 Driver</a><br>
-        ROS 2 driver for Revo 2 hand control.
       </td>
     </tr>
     <!-- ===== Simulation ===== -->
@@ -147,10 +147,10 @@
         <a href="https://github.com/BrainCoTech/brainco-revohuman-edge">RevoHuman Edge Guides &amp; Release Notes</a>
       </td>
     </tr>
-    <!-- ===== Ecosystem ===== -->
+    <!-- ===== Integrations & Demos ===== -->
     <tr>
       <td colspan="1" rowspan="4" align="center">
-        <b>Ecosystem</b>
+        <b>Integrations &amp; Demos</b>
       </td>
       <td>
         <a href="https://braincotech.github.io/Revo3-Demos/#collection">Revo3 Demo Showcase</a><br>
