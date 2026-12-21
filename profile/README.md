@@ -30,7 +30,7 @@
 </p>
 
 
-## 🤖 Robotics
+## 🤖 Revo Robotics
 
 <table>
   <thead>
