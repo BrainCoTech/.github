@@ -30,7 +30,7 @@
 </p>
 
 
-## 🤖 Dexterous Hand — Open Source Projects
+## 🤖 Robotics
 
 <table>
   <thead>
@@ -47,7 +47,8 @@
       </td>
       <td>
         <a href="https://github.com/BrainCoTech/brainco-revo3-sdk">Revo3 Hand SDK</a><br>
-        Python &amp; C/C++ examples for Revo 3.
+        Python &amp; C/C++ examples for Revo 3.<br>
+        <a href="https://github.com/BrainCoTech/revo3-mirror">Revo3 Live Mirror</a> · Desktop URDF viewer for joint feedback over RS-485.
       </td>
     </tr>
     <tr>
@@ -101,7 +102,7 @@
     </tr>
     <!-- ===== Simulation ===== -->
     <tr>
-      <td rowspan="2" align="center">
+      <td rowspan="4" align="center">
         <b>Simulation</b>
       </td>
       <td>
@@ -113,6 +114,37 @@
       <td>
         <a href="https://github.com/BrainCoTech/RevoLab">RevoLab (Reinforcement Learning)</a><br>
         Isaac Lab reinforcement learning environments and training examples for Revo 3 and Revotron arm-hand systems.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/BrainCoTech/Revo-MjLab">Revo-MjLab</a><br>
+        mjlab reinforcement learning tasks for Revo 3 hands and arm-hand systems.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://github.com/BrainCoTech/RevoSysID">RevoSysID</a><br>
+        System identification tools and simulation assets for Revo 3 Ultra21.
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Benchmarks</b>
+      </td>
+      <td>
+        <a href="https://github.com/BrainCoTech/RevoBench">RevoBench</a><br>
+        Benchmark for tactile dexterity and bimanual manipulation, with an interactive Isaac Sim viewer.
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <b>Data Capture</b>
+      </td>
+      <td>
+        <a href="https://github.com/BrainCoTech/brainco-revohuman-sdk">RevoHuman SDK</a><br>
+        Python and C SDKs for RevoHuman data gloves, with ROS 2 nodes and MCAP recording.<br>
+        <a href="https://github.com/BrainCoTech/brainco-revohuman-edge">RevoHuman Edge Guides &amp; Release Notes</a>
       </td>
     </tr>
     <!-- ===== Ecosystem ===== -->
