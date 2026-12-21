@@ -63,7 +63,7 @@
       </td>
       <td>
         <a href="https://github.com/BrainCoTech/revo-hand-firmware">Revo Hand Firmware</a><br>
-        Firmware releases for Revo 1, Revo 2 (Basic / Advanced / Tactile) and the Revo 3 main controller. Supported update protocols vary by model.
+        Firmware releases for Revo 1, Revo 2 (Basic / Advanced / Tactile), and Revo 3. Supported update protocols vary by model.
       </td>
     </tr>
     <!-- ===== Digital Assets ===== -->
