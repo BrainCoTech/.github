@@ -53,7 +53,7 @@
     <tr>
       <td>
         <a href="https://github.com/BrainCoTech/brainco-hand-sdk">Revo2 Hand SDK</a><br>
-        Python &amp; C/C++ examples for Revo 2 / Revo 1, Control Glove, and EMG Armband.
+        Python &amp; C/C++ examples for Revo 2 and Revo 1. Python examples for Control Glove and EMG Armband.
       </td>
     </tr>
     <!-- ===== Firmware ===== -->
@@ -63,7 +63,7 @@
       </td>
       <td>
         <a href="https://github.com/BrainCoTech/revo-hand-firmware">Revo Hand Firmware</a><br>
-        Firmware releases for Revo 2 (Basic / Advanced / Tactile) and the Revo 3 main controller. Supported update protocols vary by model.
+        Firmware releases for Revo 1, Revo 2 (Basic / Advanced / Tactile) and the Revo 3 main controller. Supported update protocols vary by model.
       </td>
     </tr>
     <!-- ===== Digital Assets ===== -->
@@ -90,7 +90,7 @@
     </tr>
     <!-- ===== ROS ===== -->
     <tr>
-      <td colspan="1" rowspan="4" align="center">
+      <td colspan="1" rowspan="2" align="center">
         <b>ROS</b>
       </td>
       <td>
@@ -100,20 +100,8 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/BrainCoTech/brainco_hand_ros2">Revo Hand ROS 2 Driver</a><br>
-        ROS 2 driver for Revo 2 / Revo 1 hand control.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/BrainCoTech/ros2_control_demos">Revo Hand ROS 2 Control Demos</a><br>
-        ROS 2 Control demos for Revo Hand.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/BrainCoTech/ethercat_driver_ros2_examples">Revo Hand ROS 2 EtherCAT Driver</a><br>
-        EtherCAT driver examples for ROS 2, enabling high-frequency real-time control.
+        <a href="https://github.com/BrainCoTech/brainco_hand_ros2">Revo 2 Hand ROS 2 Driver</a><br>
+        ROS 2 driver for Revo 2 hand control.
       </td>
     </tr>
     <!-- ===== Simulation ===== -->
