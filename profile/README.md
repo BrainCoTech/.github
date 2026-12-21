@@ -68,7 +68,7 @@
     </tr>
     <!-- ===== Digital Assets ===== -->
     <tr>
-      <td colspan="1" rowspan="3" align="center">
+      <td colspan="1" rowspan="2" align="center">
         <b>Digital Assets</b>
       </td>
       <td>
@@ -78,14 +78,9 @@
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/BrainCoTech/revo2_description">Legacy Revo2 URDF for ROS 2</a><br>
-        Legacy ROS 2 URDF package for Revo2 compatibility.
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/BrainCoTech/revo2_description_ros1">Legacy Revo2 URDF for ROS 1</a><br>
-        Legacy ROS 1 URDF package for Revo2 compatibility.
+        <b>Legacy Revo 2 URDF packages</b> ·
+        <a href="https://github.com/BrainCoTech/revo2_description">ROS 2</a> ·
+        <a href="https://github.com/BrainCoTech/revo2_description_ros1">ROS 1</a>
       </td>
     </tr>
     <!-- ===== ROS ===== -->
@@ -143,8 +138,9 @@
     <tr>
       <td>
         📖 <b>Robot Arm:</b><br>
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo2.html">Revo Hand + 6 DoF Arm (Revo 2)</a><br>
-        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo1.html">Revo Hand + 6 DoF Arm (Revo 1)</a><br>
+        <b>Revo Hand + 6 DoF Arm</b> ·
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo2.html">Revo 2</a> ·
+        <a href="https://www.brainco-hz.com/docs/revolimb-hand/ecology/mechanical_revo1.html">Revo 1</a><br>
         <a href="https://github.com/BrainCoTech/revo2_demos">Revo 2 Robotic Arm Demos</a>
       </td>
     </tr>
