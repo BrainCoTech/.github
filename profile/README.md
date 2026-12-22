@@ -46,21 +46,21 @@
         <b>SDK</b>
       </td>
       <td>
-        <a href="https://github.com/BrainCoTech/brainco-revo3-sdk">Revo3 Hand SDK</a><br>
+        <a href="https://github.com/BrainCoTech/brainco-revo3-sdk">Revo 3 Hand SDK Examples</a><br>
         Python &amp; C/C++ examples for Revo 3.<br>
         <a href="https://github.com/BrainCoTech/revo3-mirror">Revo3 Live Mirror</a> · Desktop URDF viewer for joint feedback over RS-485.
       </td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/BrainCoTech/brainco-hand-sdk">Revo2 Hand SDK</a><br>
+        <a href="https://github.com/BrainCoTech/brainco-hand-sdk">Revo 1 &amp; Revo 2 Hand SDK Examples</a><br>
         Python &amp; C/C++ examples for Revo 2 and Revo 1. Python examples for Control Glove and EMG Armband.
       </td>
     </tr>
-    <!-- ===== ROS ===== -->
+    <!-- ===== ROS 2 ===== -->
     <tr>
       <td colspan="1" rowspan="2" align="center">
-        <b>ROS</b>
+        <b>ROS 2</b>
       </td>
       <td>
         <a href="https://github.com/BrainCoTech/brainco_revo3_ros2">Revo3 Hand ROS 2 Driver</a><br>
@@ -73,13 +73,13 @@
         ROS 2 driver for Revo 2 hand control.
       </td>
     </tr>
-    <!-- ===== Firmware ===== -->
+    <!-- ===== Firmware & Tools ===== -->
     <tr>
       <td align="center">
-        <b>Firmware</b>
+        <b>Firmware &amp; Tools</b>
       </td>
       <td>
-        <a href="https://github.com/BrainCoTech/revo-hand-firmware">Revo Hand Firmware</a><br>
+        <a href="https://github.com/BrainCoTech/revo-hand-firmware">Revo Hand Firmware &amp; Tools</a><br>
         Firmware releases for Revo 1, Revo 2 (Basic / Advanced / Tactile), and Revo 3. Supported update protocols vary by model.
       </td>
     </tr>
@@ -204,10 +204,10 @@
     </tr>
   </thead>
   <tbody>
-    <!-- ===== EEG & Stimulation ===== -->
+    <!-- ===== EEG, Stimulation & Event Marking ===== -->
     <tr>
       <td colspan="1" rowspan="3" align="center">
-        <b>EEG & Stimulation</b>
+        <b>EEG, Stimulation &amp; Event Marking</b>
       </td>
       <td>
         🔒 <a href="https://github.com/BrainCoTech/eeg-32ch-example">32ch EEG SDK</a><br>
