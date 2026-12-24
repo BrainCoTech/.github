@@ -138,13 +138,22 @@
       </td>
     </tr>
     <tr>
-      <td align="center">
-        <b>Data Capture</b>
+      <td rowspan="2" align="center">
+        <b>Data Capture &amp; Datasets</b>
       </td>
       <td>
+        <a href="https://braincotech.github.io/brainco-revohuman-sdk/revohuman/">RevoHuman</a> ·
+        <a href="https://braincotech.github.io/brainco-revohuman-sdk/techreport/#report">CoMaR &amp; RevoHuman Technical Report</a><br>
         <a href="https://github.com/BrainCoTech/brainco-revohuman-sdk">RevoHuman SDK</a><br>
         Python and C SDKs for RevoHuman data gloves, with ROS 2 nodes and MCAP recording.<br>
-        <a href="https://github.com/BrainCoTech/brainco-revohuman-edge">RevoHuman Edge Guides &amp; Release Notes</a>
+        <a href="https://github.com/BrainCoTech/brainco-revohuman-edge">RevoHuman Edge Guides &amp; Release Notes</a><br>
+        <a href="https://huggingface.co/datasets/BrainCoTech/BrainCo-CoMaR-RevoHuman">CoMaR-RevoHuman Dataset</a> · Human demonstrations with tactile data from all fingers on both hands.
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <a href="https://huggingface.co/datasets/BrainCoTech/BrainCo-Teleop-RevoTron">RevoTron Teleoperation Dataset</a><br>
+        Real-world demonstrations with two robotic arms and two Revo3 hands, including control commands and joint feedback.
       </td>
     </tr>
     <!-- ===== Integrations & Demos ===== -->
